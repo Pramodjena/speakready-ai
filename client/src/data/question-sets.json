@@ -1,0 +1,821 @@
+[
+  {
+    "id": "set-01",
+    "title": "Personal Introduction",
+    "category": "general",
+    "level": "Beginner",
+    "company_focus": "TCS",
+    "questions": [
+      {
+        "id": "q1-1",
+        "prompt": "Introduce yourself as if you are attending an MNC interview.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q1-2",
+        "prompt": "Describe your educational background and the skills you have developed.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q1-3",
+        "prompt": "What are your biggest strengths, and how do they help you at work?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q1-4",
+        "prompt": "Describe one area you are actively trying to improve.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q1-5",
+        "prompt": "Why do you want to work for a large multinational company?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-02",
+    "title": "Career Goals",
+    "category": "general",
+    "level": "Beginner",
+    "company_focus": "Deloitte",
+    "questions": [
+      {
+        "id": "q2-1",
+        "prompt": "Where do you see yourself in three years?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q2-2",
+        "prompt": "What motivates you to learn new skills?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q2-3",
+        "prompt": "Describe the kind of work environment where you perform best.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q2-4",
+        "prompt": "How do you respond when you do not know the answer to a question?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q2-5",
+        "prompt": "What does professional success mean to you?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-03",
+    "title": "Education and Learning",
+    "category": "general",
+    "level": "Beginner",
+    "company_focus": "Cognizant",
+    "questions": [
+      {
+        "id": "q3-1",
+        "prompt": "Describe a subject you enjoyed studying and explain why.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q3-2",
+        "prompt": "Tell me about a project you completed during your education.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q3-3",
+        "prompt": "How do you manage learning something difficult?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q3-4",
+        "prompt": "Describe a time you received useful feedback.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q3-5",
+        "prompt": "What have you learned recently that could help your career?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-04",
+    "title": "Workplace Communication",
+    "category": "situational",
+    "level": "Beginner",
+    "company_focus": "Wipro",
+    "questions": [
+      {
+        "id": "q4-1",
+        "prompt": "Your teammate misunderstands your instructions. How would you clarify them?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q4-2",
+        "prompt": "You need to explain a technical issue to a non-technical colleague. What would you say?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q4-3",
+        "prompt": "A meeting is running late and you have another commitment. How would you communicate this?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q4-4",
+        "prompt": "How would you politely disagree with your manager?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q4-5",
+        "prompt": "A colleague has not replied to an urgent message. What would you do?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-05",
+    "title": "Customer Handling",
+    "category": "situational",
+    "level": "Beginner",
+    "company_focus": "TCS",
+    "questions": [
+      {
+        "id": "q5-1",
+        "prompt": "A customer is upset because a service is unavailable. Respond professionally.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q5-2",
+        "prompt": "A customer asks a question you cannot answer immediately. What would you say?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q5-3",
+        "prompt": "How would you handle a customer who repeatedly interrupts you?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q5-4",
+        "prompt": "Explain how you would confirm that you understood a customer's problem.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q5-5",
+        "prompt": "A customer requests something outside company policy. How would you respond?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-06",
+    "title": "Teamwork",
+    "category": "situational",
+    "level": "Beginner",
+    "company_focus": "Deloitte",
+    "questions": [
+      {
+        "id": "q6-1",
+        "prompt": "Describe how you would contribute to a team with different working styles.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q6-2",
+        "prompt": "Two teammates disagree about an approach. How could you help?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q6-3",
+        "prompt": "A teammate is falling behind on a shared task. What would you do?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q6-4",
+        "prompt": "How do you make sure quieter team members are heard?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q6-5",
+        "prompt": "Describe a successful team experience.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-07",
+    "title": "Time Management",
+    "category": "situational",
+    "level": "Beginner",
+    "company_focus": "Cognizant",
+    "questions": [
+      {
+        "id": "q7-1",
+        "prompt": "You receive two urgent tasks with the same deadline. How would you prioritize?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q7-2",
+        "prompt": "You realize you may miss a deadline. What should you communicate?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q7-3",
+        "prompt": "How do you stay organized when handling several tasks?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q7-4",
+        "prompt": "A last-minute task changes your plan. How do you respond?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q7-5",
+        "prompt": "Describe a time you completed work under time pressure.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-08",
+    "title": "Problem Solving",
+    "category": "situational",
+    "level": "Beginner",
+    "company_focus": "Wipro",
+    "questions": [
+      {
+        "id": "q8-1",
+        "prompt": "You notice an error shortly before a presentation. What do you do?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q8-2",
+        "prompt": "A process is taking longer than expected. How would you investigate?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q8-3",
+        "prompt": "You are given an unfamiliar task with limited instructions. Explain your approach.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q8-4",
+        "prompt": "Describe a problem you solved and the steps you took.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q8-5",
+        "prompt": "How do you decide when to ask for help?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-09",
+    "title": "Reading Aloud - Clear Speech",
+    "category": "reading",
+    "level": "Intermediate",
+    "company_focus": "TCS",
+    "questions": [
+      {
+        "id": "q9-1",
+        "prompt": "Read aloud clearly: Effective communication helps teams share ideas, solve problems, and build trust.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q9-2",
+        "prompt": "Read aloud clearly: Please review the project schedule and share your feedback before Friday.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q9-3",
+        "prompt": "Read aloud clearly: Our goal is to provide reliable service and a positive customer experience.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q9-4",
+        "prompt": "Read aloud clearly: Good preparation improves confidence during professional conversations.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q9-5",
+        "prompt": "Read aloud clearly: The team will discuss progress, identify risks, and agree on the next steps.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-10",
+    "title": "Reading Aloud - Business English",
+    "category": "reading",
+    "level": "Intermediate",
+    "company_focus": "Deloitte",
+    "questions": [
+      {
+        "id": "q10-1",
+        "prompt": "Read aloud clearly: We appreciate your patience while our support team investigates the issue.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q10-2",
+        "prompt": "Read aloud clearly: The quarterly report summarizes performance, opportunities, and key priorities.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q10-3",
+        "prompt": "Read aloud clearly: Kindly confirm your availability for the training session next week.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q10-4",
+        "prompt": "Read aloud clearly: Employees should protect confidential information and follow company policies.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q10-5",
+        "prompt": "Read aloud clearly: Please communicate any changes to the delivery timeline as early as possible.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-11",
+    "title": "Reading Aloud - Numbers and Dates",
+    "category": "reading",
+    "level": "Intermediate",
+    "company_focus": "Cognizant",
+    "questions": [
+      {
+        "id": "q11-1",
+        "prompt": "Read aloud: The meeting begins at 10:30 a.m. on 14 January.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q11-2",
+        "prompt": "Read aloud: The service desk received 125 requests during the first week.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q11-3",
+        "prompt": "Read aloud: The project is expected to finish in approximately six weeks.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q11-4",
+        "prompt": "Read aloud: The customer reference number is 482731.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q11-5",
+        "prompt": "Read aloud: The office will remain closed on Monday, 26 January.",
+        "type": "reading",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-12",
+    "title": "Listening and Recall",
+    "category": "listening",
+    "level": "Intermediate",
+    "company_focus": "Wipro",
+    "questions": [
+      {
+        "id": "q12-1",
+        "prompt": "Listen to the examiner's short passage, then summarize it: A project team has moved its weekly meeting from Tuesday to Thursday because the client review is scheduled for Wednesday. The team must share updated reports by Thursday morning.",
+        "type": "listening",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q12-2",
+        "prompt": "Listen and summarize: A customer reported that a payment was processed but the order confirmation did not arrive. Support verified the payment and escalated the missing confirmation to the order team.",
+        "type": "listening",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q12-3",
+        "prompt": "Listen and recall the details: The training begins at 9 a.m. in Conference Room B. Participants should bring their laptops and complete the pre-reading before arrival.",
+        "type": "listening",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q12-4",
+        "prompt": "Listen and summarize: The release has been postponed by two days to allow additional quality checks. The revised launch date will be shared after approval.",
+        "type": "listening",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q12-5",
+        "prompt": "Listen and recall: The help desk is available from 8 a.m. to 8 p.m. on weekdays. Urgent issues outside these hours should be logged through the support portal.",
+        "type": "listening",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-13",
+    "title": "Listening - Workplace Instructions",
+    "category": "listening",
+    "level": "Intermediate",
+    "company_focus": "TCS",
+    "questions": [
+      {
+        "id": "q13-1",
+        "prompt": "Listen, then repeat the key instructions: Open the shared folder, review the latest version, and add your comments before the end of the day.",
+        "type": "listening",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q13-2",
+        "prompt": "Listen and explain the deadline: Submit the draft by Wednesday afternoon. The final version is due Friday at noon.",
+        "type": "listening",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q13-3",
+        "prompt": "Listen and identify the action: If the application displays an error, capture a screenshot and include the time it occurred when raising a ticket.",
+        "type": "listening",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q13-4",
+        "prompt": "Listen and summarize: The manager asked the team to focus on critical defects first and move minor visual changes to the next sprint.",
+        "type": "listening",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q13-5",
+        "prompt": "Listen and recall the location: The interview will take place on the second floor, in meeting room 204.",
+        "type": "listening",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-14",
+    "title": "Grammar and Sentence Formation",
+    "category": "grammar",
+    "level": "Intermediate",
+    "company_focus": "Deloitte",
+    "questions": [
+      {
+        "id": "q14-1",
+        "prompt": "Correct this sentence aloud: She don't have the access to the report.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q14-2",
+        "prompt": "Correct this sentence aloud: I am working here since two years.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q14-3",
+        "prompt": "Correct this sentence aloud: He explained me the process.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q14-4",
+        "prompt": "Say this more professionally: Send me the file fast.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q14-5",
+        "prompt": "Create a clear sentence using the words: although, deadline, complete.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-15",
+    "title": "Vocabulary and Paraphrasing",
+    "category": "grammar",
+    "level": "Intermediate",
+    "company_focus": "Cognizant",
+    "questions": [
+      {
+        "id": "q15-1",
+        "prompt": "Explain the meaning of 'collaborate' and use it in a sentence.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q15-2",
+        "prompt": "Replace 'I am very good at solving problems' with a professional alternative.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q15-3",
+        "prompt": "Explain the difference between 'affect' and 'effect'.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q15-4",
+        "prompt": "Paraphrase professionally: We cannot do this now because we are busy.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q15-5",
+        "prompt": "Use the word 'reliable' in a sentence about workplace performance.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-16",
+    "title": "Fluency - One Minute Speaking",
+    "category": "fluency",
+    "level": "Intermediate",
+    "company_focus": "Wipro",
+    "questions": [
+      {
+        "id": "q16-1",
+        "prompt": "Speak for one minute about the importance of teamwork.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      },
+      {
+        "id": "q16-2",
+        "prompt": "Speak for one minute about a technology that has improved daily life.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      },
+      {
+        "id": "q16-3",
+        "prompt": "Speak for one minute about how you manage stress.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      },
+      {
+        "id": "q16-4",
+        "prompt": "Speak for one minute about the value of continuous learning.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      },
+      {
+        "id": "q16-5",
+        "prompt": "Speak for one minute about a person who inspires you.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      }
+    ]
+  },
+  {
+    "id": "set-17",
+    "title": "Opinion and Discussion",
+    "category": "fluency",
+    "level": "Advanced",
+    "company_focus": "TCS",
+    "questions": [
+      {
+        "id": "q17-1",
+        "prompt": "Is remote work as effective as office work? Give reasons for your view.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      },
+      {
+        "id": "q17-2",
+        "prompt": "Should employees learn new technology continuously? Explain your opinion.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      },
+      {
+        "id": "q17-3",
+        "prompt": "What matters more in a team: speed or accuracy? Support your answer.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      },
+      {
+        "id": "q17-4",
+        "prompt": "How can companies create a positive customer experience?",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      },
+      {
+        "id": "q17-5",
+        "prompt": "Is clear communication more important than technical knowledge in some roles? Explain.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      }
+    ]
+  },
+  {
+    "id": "set-18",
+    "title": "Deloitte-Style Professional Scenarios",
+    "category": "situational",
+    "level": "Advanced",
+    "company_focus": "Deloitte",
+    "questions": [
+      {
+        "id": "q18-1",
+        "prompt": "A stakeholder changes requirements close to delivery. How would you manage expectations?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q18-2",
+        "prompt": "You find that a presentation contains an unsupported claim. What would you do?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q18-3",
+        "prompt": "A client asks for a status update but the team has incomplete information. Respond.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q18-4",
+        "prompt": "How would you explain a project risk and propose a mitigation?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q18-5",
+        "prompt": "You have to present an unfamiliar topic to senior colleagues. How would you prepare?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-19",
+    "title": "TCS/Cognizant-Style Communication",
+    "category": "general",
+    "level": "Advanced",
+    "company_focus": "Cognizant",
+    "questions": [
+      {
+        "id": "q19-1",
+        "prompt": "Describe your daily routine in clear, structured English.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q19-2",
+        "prompt": "Explain a technical concept you know in simple language.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q19-3",
+        "prompt": "A caller says they cannot access their account. How would you begin the conversation?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q19-4",
+        "prompt": "Describe a time you had to adapt to a change.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q19-5",
+        "prompt": "Why are listening skills important in customer-facing roles?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-20",
+    "title": "Wipro-Style Service Scenarios",
+    "category": "situational",
+    "level": "Advanced",
+    "company_focus": "Wipro",
+    "questions": [
+      {
+        "id": "q20-1",
+        "prompt": "A user says their issue is still unresolved after two attempts. What would you say?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q20-2",
+        "prompt": "You need to put a caller on hold to check information. Ask permission professionally.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q20-3",
+        "prompt": "A customer is speaking quickly and you cannot understand the details. How would you respond?",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q20-4",
+        "prompt": "Explain how you would close a support call after resolving an issue.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      },
+      {
+        "id": "q20-5",
+        "prompt": "A user requests an update on a ticket with no new progress. Give a helpful response.",
+        "type": "speaking",
+        "time_limit_seconds": 45
+      }
+    ]
+  },
+  {
+    "id": "set-21",
+    "title": "Full Mock - Mixed Assessment",
+    "category": "mixed",
+    "level": "Advanced",
+    "company_focus": "TCS",
+    "questions": [
+      {
+        "id": "q21-1",
+        "prompt": "Introduce yourself in 45 seconds.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      },
+      {
+        "id": "q21-2",
+        "prompt": "Read aloud clearly: Our team is committed to quality, accountability, and continuous improvement.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      },
+      {
+        "id": "q21-3",
+        "prompt": "A customer is frustrated by a delayed response. Give a professional reply.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      },
+      {
+        "id": "q21-4",
+        "prompt": "Speak for one minute about a challenge you overcame.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      },
+      {
+        "id": "q21-5",
+        "prompt": "Listen to and summarize: The deployment is planned for Saturday evening after the backup is verified and the change request is approved.",
+        "type": "speaking",
+        "time_limit_seconds": 60
+      }
+    ]
+  }
+]
